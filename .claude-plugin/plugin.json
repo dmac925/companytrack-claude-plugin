@@ -1,0 +1,23 @@
+{
+  "name": "companytrack",
+  "version": "1.0.0",
+  "description": "UK company data from Companies House and derived sources — search 5.8M active companies, then pull accounts, directors, shareholders, group structure, filings, charges, property, grants, fundraisings, and news.",
+  "author": {
+    "name": "CompanyTrack",
+    "email": "contact@companytrack.com",
+    "url": "https://companytrack.com"
+  },
+  "homepage": "https://companytrack.com/mcp-server",
+  "repository": "https://github.com/dmac925/companytrack-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "uk",
+    "companies-house",
+    "company-data",
+    "financials",
+    "directors",
+    "shareholders",
+    "due-diligence",
+    "mcp"
+  ]
+}
