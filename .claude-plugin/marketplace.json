@@ -1,0 +1,15 @@
+{
+  "name": "companytrack",
+  "owner": {
+    "name": "CompanyTrack",
+    "email": "contact@companytrack.com",
+    "url": "https://companytrack.com"
+  },
+  "plugins": [
+    {
+      "name": "companytrack",
+      "source": "./",
+      "description": "UK company data from Companies House and derived sources — search 5.8M active companies, then pull accounts, directors, shareholders, group structure, filings, charges, property, grants, fundraisings, and news."
+    }
+  ]
+}
