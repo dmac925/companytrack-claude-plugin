@@ -10,6 +10,14 @@
   "homepage": "https://companytrack.com/mcp-server",
   "repository": "https://github.com/companytrack/companytrack-claude-plugin",
   "license": "MIT",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "CompanyTrack API key",
+      "description": "Free at https://companytrack.com/api-keys — 1,000 credits/month, no card required.",
+      "sensitive": true
+    }
+  },
   "keywords": [
     "uk",
     "companies-house",

@@ -29,19 +29,16 @@ All tools are read-only.
 
 1. Get a free API key at **[companytrack.com/api-keys](https://companytrack.com/api-keys)**
    — the free tier includes 1,000 API/MCP credits a month, no card required.
-2. Export it before starting Claude Code:
-
-   ```sh
-   export COMPANYTRACK_API_KEY=ct_your_key_here
-   ```
-
-   Add that line to your `~/.zshrc` / `~/.bashrc` to make it permanent.
-3. Install the plugin and start asking about UK companies:
+2. Install the plugin. When you enable it, Claude prompts for your CompanyTrack
+   API key and stores it securely in your system keychain.
+3. Start asking about UK companies:
 
    > "Who are the directors of Monzo Bank and what did it report in its last accounts?"
 
-Without the key set, the server responds 401 and tool calls will tell you the
-key is missing — set the variable and restart Claude Code.
+If the key is missing or wrong, tool calls return a clear error telling you
+where to get one — re-enter it in the plugin's settings.
+
+Works in Claude Code and Claude Cowork.
 
 ## Pricing and limits
 
