@@ -1,5 +1,6 @@
 {
   "name": "companytrack",
+  "description": "CompanyTrack's own plugin marketplace — hosts the CompanyTrack UK company data plugin.",
   "owner": {
     "name": "CompanyTrack",
     "email": "contact@companytrack.com",
