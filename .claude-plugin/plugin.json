@@ -8,7 +8,7 @@
     "url": "https://companytrack.com"
   },
   "homepage": "https://companytrack.com/mcp-server",
-  "repository": "https://github.com/dmac925/companytrack-claude-plugin",
+  "repository": "https://github.com/companytrack/claude-plugin",
   "license": "MIT",
   "keywords": [
     "uk",
